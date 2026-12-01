@@ -1,5 +1,5 @@
-from lineups import select_formation, display_positions
-
+from lineups import select_formation, display_positions, create_lineup
+from players import players
 
 def main():
     print("AMATEUR FOOTBALL MANAGER")
@@ -9,6 +9,7 @@ def main():
 
     if formation is not None:
         display_positions(formation)
+        create_lineup(formation, players)
 
 
 if __name__ == "__main__":

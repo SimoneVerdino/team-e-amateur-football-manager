@@ -1,3 +1,5 @@
+from players import players
+
 # Supported formations
 FORMATIONS = {
     "442": [
@@ -69,3 +71,9 @@ def display_positions(formation):
 
     for position in FORMATIONS[formation]:
         print(f"- {position}")
+
+def create_lineup(formation, players):
+    print("\nRegistered players:")
+
+    for player in players:
+        print(player["name"])
