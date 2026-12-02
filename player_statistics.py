@@ -8,3 +8,9 @@ def statistics_text(player):
     return (f"{player['name']}: {player['goals']} goals, "
             f"{player['assists']} assists, "
             f"{player['appearances']} appearances")
+
+def add_statistics(player, goals, assists, appearances):
+    """Add the new values to the old totals of the player."""
+    player["goals"] = player["goals"] + goals
+    player["assists"] = player["assists"] + assists
+    player["appearances"] = player["appearances"] + appearances
