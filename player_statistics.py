@@ -14,3 +14,21 @@ def add_statistics(player, goals, assists, appearances):
     player["goals"] = player["goals"] + goals
     player["assists"] = player["assists"] + assists
     player["appearances"] = player["appearances"] + appearances
+
+# ---------- User Story 6: Manage player statistics ----------
+
+def manage_statistics(team):
+    """Search a player, show his statistics and add new values."""
+    search_term = input("Search for a player: ")
+    i = find_player(team, search_term)
+    if i == -1:
+        print("No player found.")
+    else:
+        player = team[i]
+        print(statistics_text(player))
+        goals = ask_for_number("Goals to add: ", 0, 99)
+        assists = ask_for_number("Assists to add: ", 0, 99)
+        appearances = ask_for_number("Appearances to add: ", 0, 99)
+        add_statistics(player, goals, assists, appearances)
+        print("New totals:")
+        print(statistics_text(player))
