@@ -5,12 +5,14 @@ from storage import load_players
 
 # ---------- Basic functions used by all user stories ----------
 
-def create_player(name, position, jersey_number):
+def create_player(name, position, jersey_number, age):
     """Return a new player as a dictionary."""
     player = {
         "name": name,
         "position": position,
         "jersey_number": jersey_number,
+        "age": age,
+        "status": "available",
         "goals": 0,
         "assists": 0,
         "appearances": 0,
@@ -89,8 +91,11 @@ def add_new_player(team):
     name = ask_for_text("Name: ")
     position = ask_for_text("Position: ")
     jersey_number = ask_for_number("Jersey number (1-99): ", 1, 99)
-    new_player = create_player(name, position, jersey_number)
+    age = ask_for_number("Age: ", 1, 100)
+
+    new_player = create_player(name, position, jersey_number, age)
     team.append(new_player)
+
     print(f"{name} was added.")
     print(f"The team has {len(team)} players.")
 
