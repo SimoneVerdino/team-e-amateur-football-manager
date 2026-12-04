@@ -1,3 +1,14 @@
 """Functions to save the players in a file and load them again."""
 
 FILENAME = "players.txt"
+
+def save_players(team):
+    """Write every player to the file, one value per line."""
+    with open(FILENAME, "w") as outfile:
+        for player in team:
+            outfile.write(f"{player['name']}\n")
+            outfile.write(f"{player['position']}\n")
+            outfile.write(f"{player['jersey_number']}\n")
+            outfile.write(f"{player['goals']}\n")
+            outfile.write(f"{player['assists']}\n")
+            outfile.write(f"{player['appearances']}\n")
