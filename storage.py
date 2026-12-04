@@ -23,6 +23,13 @@ def load_players():
         with open(FILENAME, "r") as infile:
             # Each player uses 6 lines; the first line is the name
             name = infile.readline()
+            while name != "":
+                position = infile.readline()
+                jersey_number = infile.readline()
+                goals = infile.readline()
+                assists = infile.readline()
+                appearances = infile.readline()
+                name = infile.readline()
     except FileNotFoundError:
         print(f"The file {FILENAME} was not found. Starting with no players.")
     return team
