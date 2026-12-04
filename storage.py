@@ -36,7 +36,7 @@ def load_players():
                     "jersey_number": int(jersey_number.rstrip("\n")),
                     "goals": int(goals.rstrip("\n")),
                     "assists": int(assists.rstrip("\n")),
-                    "appearances": int(appearances.rstrip(\n")),
+                    "appearances": int(appearances.rstrip("\n")),
                 }
                 team.append(player)
                 name = infile.readline()
