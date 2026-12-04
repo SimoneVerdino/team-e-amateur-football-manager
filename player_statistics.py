@@ -9,11 +9,13 @@ def statistics_text(player):
             f"{player['assists']} assists, "
             f"{player['appearances']} appearances")
 
+
 def add_statistics(player, goals, assists, appearances):
     """Add the new values to the old totals of the player."""
     player["goals"] = player["goals"] + goals
     player["assists"] = player["assists"] + assists
     player["appearances"] = player["appearances"] + appearances
+
 
 # ---------- User Story 6: Manage player statistics ----------
 

@@ -2,6 +2,7 @@
 
 FILENAME = "players.txt"
 
+
 def save_players(team):
     """Write every player to the file, one value per line."""
     with open(FILENAME, "w") as outfile:
@@ -12,6 +13,7 @@ def save_players(team):
             outfile.write(f"{player['goals']}\n")
             outfile.write(f"{player['assists']}\n")
             outfile.write(f"{player['appearances']}\n")
+
 
 def load_players():
     """Read all players from the file and return them as a list.
