@@ -1,90 +1,120 @@
 Marco Keller
 Goalkeeper
 1
+25
+available
 0
 0
 0
 Jonas Frei
 Defender
 2
+None
+available
 0
 0
 0
 Nico Brunner
 Defender
 3
+None
+available
 0
 0
 0
 Elias Huber
 Defender
 4
+None
+available
 0
 0
 0
 David Weber
 Defender
 5
+None
+available
 0
 0
 0
 Lars Baumann
 Midfielder
 6
+None
+available
 0
 0
 0
 Timo Schmid
 Midfielder
 7
+None
+available
 0
 0
 0
 Fabio Rossi
 Striker
 9
+None
+available
 0
 0
 0
 Leon Graf
 Midfielder
 10
+None
+available
 0
 0
 0
 Noah Fischer
 Striker
 11
+None
+available
 0
 0
 0
 Samuel Meyer
 Goalkeeper
 12
+None
+available
 0
 0
 0
 Jan Wyss
 Defender
 13
+None
+available
 0
 0
 0
 Robin Steiner
 Midfielder
 14
+None
+available
 0
 0
 0
 Kevin Moser
 Midfielder
 15
+None
+available
 0
 0
 0
 Luis Gerber
 Striker
 16
+None
+available
 0
 0
 0
