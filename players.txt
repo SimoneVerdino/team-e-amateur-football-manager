@@ -1,0 +1,90 @@
+Marco Keller
+Goalkeeper
+1
+0
+0
+0
+Jonas Frei
+Defender
+2
+0
+0
+0
+Nico Brunner
+Defender
+3
+0
+0
+0
+Elias Huber
+Defender
+4
+0
+0
+0
+David Weber
+Defender
+5
+0
+0
+0
+Lars Baumann
+Midfielder
+6
+0
+0
+0
+Timo Schmid
+Midfielder
+7
+0
+0
+0
+Fabio Rossi
+Striker
+9
+0
+0
+0
+Leon Graf
+Midfielder
+10
+0
+0
+0
+Noah Fischer
+Striker
+11
+0
+0
+0
+Samuel Meyer
+Goalkeeper
+12
+0
+0
+0
+Jan Wyss
+Defender
+13
+0
+0
+0
+Robin Steiner
+Midfielder
+14
+0
+0
+0
+Kevin Moser
+Midfielder
+15
+0
+0
+0
+Luis Gerber
+Striker
+16
+0
+0
+0
