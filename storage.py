@@ -18,3 +18,11 @@ def load_players():
 
     If the file does not exist yet, an empty list is returned.
     """
+     team = []
+    try:
+        with open(FILENAME, "r") as infile:
+            # Each player uses 6 lines; the first line is the name
+            name = infile.readline()
+    except FileNotFoundError:
+        print(f"The file {FILENAME} was not found. Starting with no players.")
+    return team
