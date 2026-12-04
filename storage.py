@@ -12,3 +12,9 @@ def save_players(team):
             outfile.write(f"{player['goals']}\n")
             outfile.write(f"{player['assists']}\n")
             outfile.write(f"{player['appearances']}\n")
+
+def load_players():
+    """Read all players from the file and return them as a list.
+
+    If the file does not exist yet, an empty list is returned.
+    """
