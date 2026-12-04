@@ -18,7 +18,7 @@ def load_players():
 
     If the file does not exist yet, an empty list is returned.
     """
-     team = []
+    team = []
     try:
         with open(FILENAME, "r") as infile:
             # Each player uses 6 lines; the first line is the name
