@@ -1,5 +1,7 @@
 """Functions for the players of the team (User Stories 4 and 5)."""
 
+from storage import load_players
+
 
 # ---------- Basic functions used by all user stories ----------
 
@@ -14,27 +16,6 @@ def create_player(name, position, jersey_number):
         "appearances": 0,
     }
     return player
-
-
-def create_sample_team():
-    """Return a list with 15 players."""
-    team = []
-    team.append(create_player("Marco Keller", "Goalkeeper", 1))
-    team.append(create_player("Jonas Frei", "Defender", 2))
-    team.append(create_player("Nico Brunner", "Defender", 3))
-    team.append(create_player("Elias Huber", "Defender", 4))
-    team.append(create_player("David Weber", "Defender", 5))
-    team.append(create_player("Lars Baumann", "Midfielder", 6))
-    team.append(create_player("Timo Schmid", "Midfielder", 7))
-    team.append(create_player("Fabio Rossi", "Striker", 9))
-    team.append(create_player("Leon Graf", "Midfielder", 10))
-    team.append(create_player("Noah Fischer", "Striker", 11))
-    team.append(create_player("Samuel Meyer", "Goalkeeper", 12))
-    team.append(create_player("Jan Wyss", "Defender", 13))
-    team.append(create_player("Robin Steiner", "Midfielder", 14))
-    team.append(create_player("Kevin Moser", "Midfielder", 15))
-    team.append(create_player("Luis Gerber", "Striker", 16))
-    return team
 
 
 def player_text(player):
@@ -132,5 +113,5 @@ def remove_existing_player(team):
             print("Nothing was removed.")
 
 
-# The list of players that the whole program uses
-players = create_sample_team()
+# The list of players that the whole program uses, read from the file
+players = load_players()
