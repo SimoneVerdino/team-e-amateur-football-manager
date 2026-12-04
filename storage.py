@@ -29,6 +29,16 @@ def load_players():
                 goals = infile.readline()
                 assists = infile.readline()
                 appearances = infile.readline()
+                 # rstrip("\n") removes the line break at the end
+                player = {
+                    "name": name.rstrip("\n"),
+                    "position": position.rstrip("\n"),
+                    "jersey_number": int(jersey_number.rstrip("\n")),
+                    "goals": int(goals.rstrip("\n")),
+                    "assists": int(assists.rstrip("\n")),
+                    "appearances": int(appearances.rstrip(\n")),
+                }
+                team.append(player)
                 name = infile.readline()
     except FileNotFoundError:
         print(f"The file {FILENAME} was not found. Starting with no players.")
