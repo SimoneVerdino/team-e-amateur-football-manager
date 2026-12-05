@@ -3,7 +3,7 @@ from players import players, show_all_players
 from players import add_new_player, remove_existing_player
 from player_statistics import manage_statistics
 from storage import save_players
-from player_management import edit_player_information
+from player_management import edit_player_information, manage_player_status
 
 
 def show_menu():
@@ -17,6 +17,7 @@ def show_menu():
     print("4. Manage player statistics")
     print("5. Create a lineup")
     print("6. Update player information")
+    print("7. Manage player status")
     print("0. Exit")
 
 
@@ -41,8 +42,10 @@ def main():
                 create_lineup(formation, players)
         elif choice == "6":
             edit_player_information(players)
+        elif choice == "7":
+            manage_player_status(players)
         elif choice != "0":
-            print("Invalid option, please choose 0 to 6.")
+            print("Invalid option, please choose 0 to 7.")
     # Save all changes in the file before the program ends
     save_players(players)
     print("Players saved.")
