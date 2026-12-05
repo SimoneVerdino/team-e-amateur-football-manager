@@ -4,6 +4,7 @@ from players import find_player, ask_for_number, ask_for_text
 
 # ---------- User Story 2: Update Player Information ----------
 
+
 def display_player_details(player):
     """Display all information about a selected player."""
 
@@ -14,6 +15,7 @@ def display_player_details(player):
     print(f"Position: {player['position']}")
     print(f"Jersey number: {player['jersey_number']}")
     print(f"Status: {player['status']}")
+
 
 def select_player_to_edit(team):
     """Search for a player and select him for editing."""
@@ -43,6 +45,7 @@ def select_player_to_edit(team):
     # Return the selected player
     return player
 
+
 def update_player_information(player):
     """Ask for new information and update the selected player."""
 
@@ -64,7 +67,9 @@ def update_player_information(player):
     # Display the updated information
     display_player_details(player)
 
-    # ---------- Main function for User Story 2 ----------
+
+# ---------- Main function for User Story 2 ----------
+
 
 def edit_player_information(team):
     """Search for a player and update his information."""
@@ -76,7 +81,9 @@ def edit_player_information(team):
     if player is not None:
         update_player_information(player)
 
+
 # ---------- User Story 3: Manage Player Status ----------
+
 
 def update_player_status(player):
     """Ask for a new status and update the selected player."""
@@ -105,6 +112,7 @@ def update_player_status(player):
 
     # Display the current player information
     display_player_details(player)
+
 
 def select_player_to_update(team):
     """Search for a player whose status should be updated."""

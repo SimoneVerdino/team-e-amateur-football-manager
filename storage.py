@@ -54,7 +54,8 @@ def load_players():
                     "name": lines[i].strip(),
                     "position": lines[i + 1].strip(),
                     "jersey_number": int(lines[i + 2].strip()),
-                    "age": int(age_text) if age_text and age_text != "None" else None,
+                    "age": int(age_text)
+                        if age_text and age_text != "None" else None,
                     "status": lines[i + 4].strip(),
                     "goals": int(lines[i + 5].strip()),
                     "assists": int(lines[i + 6].strip()),

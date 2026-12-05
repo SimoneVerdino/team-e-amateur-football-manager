@@ -75,13 +75,16 @@ FORMATIONS = {
 
 
 def display_formations():
+    """Display all supported formations."""
     print("Available formations:")
+
 
     for formation in FORMATIONS:
         print(formation)
 
 
 def select_formation():
+    """Ask the manager to select a supported formation."""
     display_formations()
 
     formation = input("Choose a formation: ")
@@ -94,11 +97,13 @@ def select_formation():
 
 
 def display_positions(formation):
+    """Display the positions required for the selected formation."""
     print(f"\nFormation: {formation}")
     print("Required positions:")
 
     for position in FORMATIONS[formation]:
         print(f"- {position}")
+
 
 def create_lineup(formation, players):
     """Create a lineup by assigning players to the required positions."""
@@ -121,7 +126,7 @@ def create_lineup(formation, players):
     # Display all available players with a number
     print("\nAvailable players:")
 
-    # Go through the available players and display their number, name and jersey number
+    # Go through the players and display their info
     for i in range(len(available_players)):
         print(f"{i + 1}. {available_players[i]['name']} "
               f"(#{available_players[i]['jersey_number']})")
@@ -148,7 +153,7 @@ def create_lineup(formation, players):
 
             # Check if the player has already been selected
             if selected_player in selected_players:
-                print("This player has already been selected. Choose another player.")
+                print("This player has already been selected.")
             else:
                 break
 
