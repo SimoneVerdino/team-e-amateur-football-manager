@@ -85,7 +85,7 @@ As a team manager, I want to update a player's personal and football-related inf
 **Acceptance Criteria:**
 
 - Given the team contains registered players, when the manager selects a player to edit, then the application displays the player's current information.
-- Given the manager has selected a player, when they enter valid updated information and confirm the changes, then the application saves and displays the updated information.
+- Given the manager has selected a player, when they enter valid updated information, then the application saves and displays the updated information.
 - Given the manager enters an invalid age, a non-numeric jersey number, or leaves a required field empty, when they submit the changes, then the application rejects the invalid input and informs the manager.
 - Given the team contains no registered players, when the manager attempts to update player information, then the application displays the message "No players available to edit".
 

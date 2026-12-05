@@ -43,7 +43,7 @@ FORMATIONS = {
         "Striker",
         "Left Winger"
     ],
-    
+
     "352": [
         "Goalkeeper",
         "Right Centre Back",
@@ -77,7 +77,6 @@ FORMATIONS = {
 def display_formations():
     """Display all supported formations."""
     print("Available formations:")
-
 
     for formation in FORMATIONS:
         print(formation)
