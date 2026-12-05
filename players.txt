@@ -1,119 +1,191 @@
-Marco Keller
+Kamil Grabara
 Goalkeeper
 1
+27
+available
+0
+0
+0
+Carlo Pinsoglio
+Goalkeeper
+23
+36
+available
+0
+0
+0
+Guglielmo Vicario
+Goalkeeper
 25
+30
+available
+0
+0
+0
+Bremer
+Centre Back
+3
+29
+available
+0
+0
+0
+Pierre Kalulu
+Centre Back
+15
+26
+available
+0
+0
+0
+Jhon Lucumi
+Centre Back
+26
+28
+available
+0
+0
+0
+Federico Gatti
+Centre Back
+4
+28
+available
+0
+0
+0
+Lloyd Kelly
+Centre Back
+6
+27
+available
+0
+0
+0
+Zeki Celik
+Right Back
+2
+29
+available
+0
+0
+0
+Andrea Cambiaso
+Left Back
+20
+26
+available
+0
+0
+0
+Juan Cabal
+Left Back
+32
+25
+available
+0
+0
+0
+Douglas Luiz
+Central Midfielder
+12
+28
+available
+0
+0
+0
+Weston McKennie
+Central Midfielder
+22
+28
+available
+0
+0
+0
+Teun Koopmeiners
+Central Midfielder
+8
+28
+available
+0
+0
+0
+Pape Matar Sarr
+Central Midfielder
+29
+24
+available
+0
+0
+0
+Manuel Locatelli
+Defensive Midfielder
+5
+28
 injured
 0
 0
 0
-Jonas Frei
-Defender
-2
-None
+Kerim Alajbegovic
+Attacking Midfielder
+17
+19
 available
 0
 0
 0
-Nico Brunner
-Defender
-3
-None
-available
-0
-0
-0
-Elias Huber
-Defender
-4
-None
-available
-0
-0
-0
-David Weber
-Defender
-5
-None
-available
-0
-0
-0
-Lars Baumann
-Midfielder
-6
-None
-available
-0
-0
-0
-Timo Schmid
-Midfielder
+Francisco Conceicao
+Right Winger
 7
-None
+22
 available
 0
 0
 0
-Fabio Rossi
+Nicolas Gonzalez
+Right Winger
+31
+28
+available
+0
+0
+0
+Edon Zhegrova
+Right Winger
+11
+27
+available
+0
+0
+0
+Jeremie Boga
+Left Winger
+13
+29
+available
+0
+0
+0
+Kenan Yildiz
+Left Winger
+10
+21
+available
+0
+0
+0
+Randal Kolo Muani
 Striker
 9
-None
+28
 available
-0
-0
-0
-Leon Graf
-Midfielder
 10
-None
-available
-0
-0
-0
-Noah Fischer
+5
+30
+Nick Woltemade
 Striker
-11
-None
-available
-0
-0
-0
-Samuel Meyer
-Goalkeeper
-12
-None
-available
-0
-0
-0
-Jan Wyss
-Defender
-13
-None
-available
-0
-0
-0
-Robin Steiner
-Midfielder
-14
-None
-available
-0
-0
-0
-Kevin Moser
-Midfielder
-15
-None
-available
-0
-0
-0
-Luis Gerber
-Striker
-16
-None
+27
+24
 available
 0
 0
