@@ -103,17 +103,28 @@ def display_positions(formation):
 def create_lineup(formation, players):
     """Create a lineup by assigning players to the required positions."""
 
-    # Check if there are enough players
-    if len(players) < 11:
-        print("Not enough registered players to create a lineup.")
+    # Create a list containing only available players
+    available_players = []
+
+    # Go through all registered players
+    for player in players:
+
+        # Add only players with available status
+        if player["status"] == "available":
+            available_players.append(player)
+
+    # Check if there are enough available players
+    if len(available_players) < 11:
+        print("Not enough available players to create a lineup.")
         return
 
-    # Display all registered players with a number
-    print("\nRegistered players:")
+    # Display all available players with a number
+    print("\nAvailable players:")
 
-    # Go through the player list and display each player's number and name
-    for i in range(len(players)):
-        print(f"{i + 1}. {players[i]['name']}")
+    # Go through the available players and display their number, name and jersey number
+    for i in range(len(available_players)):
+        print(f"{i + 1}. {available_players[i]['name']} "
+              f"(#{available_players[i]['jersey_number']})")
 
     # Create an empty list to store the selected players
     selected_players = []
@@ -129,11 +140,11 @@ def create_lineup(formation, players):
             player_number = ask_for_number(
                 f"\nChoose a player for {position}: ",
                 1,
-                len(players)
-            )
+                len(available_players)
+        )
 
-            # Get the selected player from the player list
-            selected_player = players[player_number - 1]
+            # Get the selected player from the available players list
+            selected_player = available_players[player_number - 1]
 
             # Check if the player has already been selected
             if selected_player in selected_players:

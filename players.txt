@@ -2,7 +2,7 @@ Marco Keller
 Goalkeeper
 1
 25
-available
+injured
 0
 0
 0
