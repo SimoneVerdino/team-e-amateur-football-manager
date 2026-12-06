@@ -133,6 +133,6 @@ def manage_player_status(team):
 
     player = select_player_to_update(team)
 
-# Do not update a player when the search returns no match.
+    # Do not update a player when the search returns no match.
     if player is not None:
         update_player_status(player)

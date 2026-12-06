@@ -1,6 +1,6 @@
 from players import ask_for_number
 
-# Supported formations
+# Each formation defines the 11 positions required for a lineup.
 FORMATIONS = {
     "442": [
         "Goalkeeper",
