@@ -107,22 +107,20 @@ def display_positions(formation):
 def create_lineup(formation, players):
     """Create a lineup by assigning players to the required positions."""
 
-    # Create a list containing only available players
+    # Injured and suspended players must not be eligible for selection.
     available_players = []
 
-    # Go through all registered players
     for player in players:
 
-        # Add only players with available status
+        # Only players who can participate in the match are eligible.
         if player["status"] == "available":
             available_players.append(player)
 
-    # Check if there are enough available players
+    # A complete lineup requires at least 11 available players.
     if len(available_players) < 11:
         print("Not enough available players to create a lineup.")
         return
 
-    # Display all available players with a number
     print("\nAvailable players:")
 
     # Go through the players and display their info
@@ -130,16 +128,15 @@ def create_lineup(formation, players):
         print(f"{i + 1}. {available_players[i]['name']} "
               f"(#{available_players[i]['jersey_number']})")
 
-    # Create an empty list to store the selected players
+    # Track selected players to prevent assigning one player twice.
     selected_players = []
 
-    # Create an empty list to store the lineup assignments
+    # Keep each formation position linked to its assigned player.
     lineup = []
 
     # Go through every required position in the selected formation
     for position in FORMATIONS[formation]:
 
-        # Ask the manager to select a player for this position
         while True:
             player_number = ask_for_number(
                 f"\nChoose a player for {position}: ",
@@ -147,29 +144,24 @@ def create_lineup(formation, players):
                 len(available_players)
         )
 
-            # Get the selected player from the available players list
             selected_player = available_players[player_number - 1]
 
-            # Check if the player has already been selected
+            # Prevent a player from occupying more than one position.
             if selected_player in selected_players:
                 print("This player has already been selected.")
             else:
                 break
 
-        # Add the selected player to the list of selected players
         selected_players.append(selected_player)
 
-        # Store the position and the selected player together
+        # Preserve the relationship between each position and its player.
         lineup.append({
             "position": position,
             "player": selected_player
         })
 
-    # Display the completed lineup
     print(f"\nCompleted lineup - Formation: {formation}")
 
-    # Go through all lineup assignments
     for assignment in lineup:
 
-        # Display the position and the assigned player's name
         print(f"{assignment['position']}: {assignment['player']['name']}")

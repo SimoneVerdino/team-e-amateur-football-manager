@@ -28,9 +28,9 @@ def player_text(player):
 
 def is_number_in_range(text, lowest, highest):
     """Return True if text is a whole number from lowest to highest."""
-    # Go through every allowed number, for example 1, 2, 3 ... 99
+    # Check each integer in the permitted range against the input.
     for number in range(lowest, highest + 1):
-        # str(8) gives the text "8", so we can compare it with the input
+        # Convert the number to text because input() returns a string.
         if text == str(number):
             return True
     return False
@@ -42,7 +42,7 @@ def ask_for_number(question, lowest, highest):
     while not is_number_in_range(text, lowest, highest):
         print(f"Please enter a number from {lowest} to {highest}.")
         text = input(question).strip()
-    # The text is valid now, so int() works
+    # Convert the validated input into an integer for further calculations.
     return int(text)
 
 
@@ -63,12 +63,12 @@ def find_player(team, search_term):
     term = search_term.strip().lower()
     if term == "":
         return -1
-    # i is the position in the list: 0, 1, 2, ...
+    # Keep the index so the matching player can be retrieved from the list.
     for i in range(len(team)):
         name = team[i]["name"].lower()
         if term in name:
             return i
-    # -1 means that no player was found
+    # Return -1 to indicate that no matching player exists.
     return -1
 
 
@@ -110,7 +110,7 @@ def remove_existing_player(team):
         print(f"Player to be removed: {player_text(team[i])}")
         answer = input("Do you really want to remove him? (y/n): ")
         if answer.strip().lower() == "y":
-            # del removes the player at position i from the list
+            # Remove the confirmed player from the team roster.
             del team[i]
             print(f"The player was removed. "
                   f"The team has {len(team)} players.")
@@ -118,5 +118,5 @@ def remove_existing_player(team):
             print("Nothing was removed.")
 
 
-# The list of players that the whole program uses, read from the file
+# Load one shared roster so all program features use the same player data.
 players = load_players()

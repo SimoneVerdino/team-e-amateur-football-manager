@@ -46,7 +46,7 @@ def main():
             manage_player_status(players)
         elif choice != "0":
             print("Invalid option, please choose 0 to 7.")
-    # Save all changes in the file before the program ends
+    # Save roster changes for the next program run.
     save_players(players)
     print("Players saved.")
     print("Goodbye!")
